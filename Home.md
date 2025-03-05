@@ -1,4 +1,3 @@
-Welcome to the you-and-me-shop wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
